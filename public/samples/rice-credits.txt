@@ -1,0 +1,45 @@
+Rice Leaf Disease Classification dataset (original JPEGs renamed), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/ai-agriculture-circuits-and-systems/rice_leaf_disease_classification
+rice-healthy.jpg: rice_leaves/healthy_rice_leaf/images/20231006_163255.jpg
+rice-blast.jpg: rice_leaves/leaf_blast/images/IMG_20231006_164616.jpg
+
+Additional images resized (up to 800 px), JPEG-encoded and renamed.
+healthy_rice_leaf-1.jpg: rice_leaves/healthy_rice_leaf/images/Healthy_rice_leaf (28).jpg
+healthy_rice_leaf-2.jpg: rice_leaves/healthy_rice_leaf/images/aug_0_14.jpg
+healthy_rice_leaf-3.jpg: rice_leaves/healthy_rice_leaf/images/aug_0_545.jpg
+healthy_rice_leaf-4.jpg: rice_leaves/healthy_rice_leaf/images/aug_0_7782.jpg
+healthy_rice_leaf-5.jpg: rice_leaves/healthy_rice_leaf/images/aug_0_8963.jpg
+leaf_blast-1.jpg: rice_leaves/leaf_blast/images/IMG_20231018_143856_1.jpg
+leaf_blast-2.jpg: rice_leaves/leaf_blast/images/aug_0_7138.jpg
+leaf_blast-3.jpg: rice_leaves/leaf_blast/images/aug_0_7870.jpg
+leaf_blast-4.jpg: rice_leaves/leaf_blast/images/aug_0_8606.jpg
+leaf_blast-5.jpg: rice_leaves/leaf_blast/images/aug_0_9308.jpg
+bacterial_leaf_blight-1.jpg: rice_leaves/bacterial_leaf_blight/images/aug_0_1185.jpg
+bacterial_leaf_blight-2.jpg: rice_leaves/bacterial_leaf_blight/images/aug_0_3042.jpg
+bacterial_leaf_blight-3.jpg: rice_leaves/bacterial_leaf_blight/images/aug_0_3920.jpg
+bacterial_leaf_blight-4.jpg: rice_leaves/bacterial_leaf_blight/images/aug_0_4932.jpg
+bacterial_leaf_blight-5.jpg: rice_leaves/bacterial_leaf_blight/images/aug_0_5890.jpg
+brown_spot-1.jpg: rice_leaves/brown_spot/images/IMG_20231014_171716.jpg
+brown_spot-2.jpg: rice_leaves/brown_spot/images/aug_0_4988.jpg
+brown_spot-3.jpg: rice_leaves/brown_spot/images/aug_0_5918.jpg
+brown_spot-4.jpg: rice_leaves/brown_spot/images/aug_0_6805.jpg
+brown_spot-5.jpg: rice_leaves/brown_spot/images/aug_0_7738.jpg
+leaf_scald-1.jpg: rice_leaves/leaf_scald/images/aug_0_1232.jpg
+leaf_scald-2.jpg: rice_leaves/leaf_scald/images/aug_0_2138.jpg
+leaf_scald-3.jpg: rice_leaves/leaf_scald/images/aug_0_3112.jpg
+leaf_scald-4.jpg: rice_leaves/leaf_scald/images/aug_0_3854.jpg
+leaf_scald-5.jpg: rice_leaves/leaf_scald/images/aug_0_5789.jpg
+sheath_blight-1.jpg: rice_leaves/sheath_blight/images/IMG_20231014_173939.jpg
+sheath_blight-2.jpg: rice_leaves/sheath_blight/images/Sheath_Blight (29).jpg
+sheath_blight-3.jpg: rice_leaves/sheath_blight/images/aug_0_292.jpg
+sheath_blight-4.jpg: rice_leaves/sheath_blight/images/aug_0_8230.jpg
+sheath_blight-5.jpg: rice_leaves/sheath_blight/images/aug_0_9140.jpg
+
+false-smut-example.jpg: Rice false smut.jpg by Aciculo, CC BY-SA 3.0 (resized and re-encoded).
+https://commons.wikimedia.org/wiki/File:Rice_false_smut.jpg
+https://creativecommons.org/licenses/by-sa/3.0/
+
+tungro-example.jpg: Rice plants affected by tungro disease1.jpg by Nozaki Michio (JIRCAS Photo Archive), CC BY 2.0 (resized and re-encoded).
+https://commons.wikimedia.org/wiki/File:Rice_plants_affected_by_tungro_disease1.jpg
+https://creativecommons.org/licenses/by/2.0/

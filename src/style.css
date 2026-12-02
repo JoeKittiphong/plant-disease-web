@@ -1,0 +1,53 @@
+@import "tailwindcss";
+@theme { --font-sans: "Leelawadee UI", "Noto Sans Thai", Tahoma, sans-serif; }
+body { @apply bg-stone-100 text-emerald-950 antialiased; font-family:var(--font-sans); }
+.wrap { @apply mx-auto w-full max-w-3xl px-4 sm:px-8; }
+header { @apply bg-[#123a2e] text-white; }
+.mast { @apply flex min-h-16 items-center justify-between gap-3; }
+.brand { @apply inline-flex items-center gap-2 text-2xl font-bold; }
+.brand img { @apply size-8; }
+.badge { @apply inline-block rounded-full bg-emerald-100 px-3 py-1 text-sm font-semibold text-emerald-950; }
+nav { @apply border-b border-emerald-900/10 bg-white; }
+.tabs { @apply flex gap-6; }
+.tabs a { @apply border-b-2 border-transparent py-3 font-semibold; }
+.tabs a.active { @apply border-emerald-700 text-emerald-800; }
+main.wrap { @apply space-y-4 py-5 sm:py-8; }
+.hero { @apply overflow-hidden rounded-3xl bg-[#123a2e] p-6 text-white sm:p-9; background-image: radial-gradient(ellipse at right top,#28634a,transparent 68%); }
+h1 { @apply text-3xl leading-tight font-bold sm:text-4xl; }
+.hero p:last-child { @apply mt-3 text-emerald-50; }
+.card { @apply space-y-3 rounded-2xl border border-emerald-900/10 bg-white p-4 shadow-sm sm:p-5; }
+h2 { @apply text-xl font-bold; }
+.slot { @apply flex min-h-44 flex-col items-center justify-center gap-2 rounded-xl border-2 border-dashed border-emerald-800/25 bg-emerald-50 p-4 text-center; }
+.slot img { @apply max-h-72 max-w-full rounded-lg object-contain; }
+.slot .leaf { @apply size-12; }
+.slot span,.muted,.privacy { @apply text-sm text-stone-600; }
+.actions { @apply grid grid-cols-2 gap-2; }
+.button { @apply relative inline-flex min-h-11 cursor-pointer items-center justify-center rounded-xl px-3 py-2 text-center font-bold; }
+.button input { @apply absolute inset-0 h-full w-full cursor-pointer opacity-0; }
+.button:focus-within,.button:focus-visible { @apply outline-2 outline-offset-2 outline-emerald-700; }
+.button:has(:disabled),button:disabled { @apply cursor-wait opacity-60; }
+.dark,.analyze { @apply bg-[#145841] text-white; }
+.light { @apply border border-emerald-900/20 bg-emerald-50; }
+.analyze { @apply w-full; }
+.warn { @apply rounded-lg bg-amber-100 px-3 py-2 text-amber-950; }
+.scores { @apply space-y-2; }
+.scores li div,.record { @apply flex items-center justify-between gap-3; }
+progress { @apply block h-2 w-full accent-emerald-700; }
+.record { @apply justify-start; }
+.record img { @apply size-16 rounded-lg object-cover; }
+summary { @apply my-2 cursor-pointer font-semibold; }
+.privacy { @apply text-center; }
+.sample-toggle { @apply flex w-full; }
+.sample-grid { @apply grid grid-cols-2 gap-2 sm:grid-cols-3; }
+.sample { @apply overflow-hidden rounded-lg border border-emerald-900/20 bg-emerald-50 text-left; }
+.sample:focus-visible { @apply outline-2 outline-offset-2 outline-emerald-700; }
+.sample img { @apply aspect-square w-full object-cover; }
+.sample span { @apply block p-2 text-sm font-semibold; }
+.crop-picker { @apply min-w-0 space-y-2; }
+.crop-picker legend { @apply mb-2 font-bold; }
+.crop-picker > div { @apply grid grid-cols-2 gap-2 sm:grid-cols-4; }
+.crop-option { @apply flex min-h-12 cursor-pointer items-center justify-center gap-1 rounded-xl border border-emerald-900/20 px-1 py-2 text-center font-semibold; }
+.crop-option input { @apply accent-emerald-700; }
+.crop-option:has(:checked) { @apply border-emerald-700 bg-emerald-100; }
+.crop-picker:disabled { @apply opacity-60; }
+.button:has(:disabled) { @apply cursor-not-allowed; }
